@@ -32,13 +32,15 @@ host access, and treat moving Google Photos items to trash as a destructive
 user-authorized action.
 
 <!-- project-continuity:managed:start -->
-
 ## Project continuity
 
 Use this repository as the project resume point. Before substantial work, read
-`PROJECT_STATE.md` and any linked plan or workstream file. A new agent should
-be able to identify the objective, verified state, next action, and material
-constraints without needing a provider-specific chat transcript or memory.
+the parts of `PROJECT_STATE.md` that say where work stands and what comes next,
+plus any plan or workstream file they link. When the file carries a long dated
+log, search it for the topic at hand instead of reading it whole. A new agent
+should be able to identify the objective, verified state, next action, and
+material constraints without needing a provider-specific chat transcript or
+memory.
 
 When a verified GitHub origin exists, use its issues and pull requests as the
 shared execution, discussion, and review record. `PROJECT_STATE.md` is a
@@ -62,12 +64,6 @@ For concurrent efforts, use one state file per independent workstream and list
 each from the root state file. Record ownership, branch, and affected paths.
 The lead maintains the root index; workers update only their assigned stream.
 State files coordinate work but are neither locks nor authorization.
-
-Record consequential user authorization with its source and exact scope.
-Preserve valid approval across handoffs, recheck material preconditions, and
-request new authorization only when scope or conditions materially change. A
-completed one-time approval does not authorize repetition. Read back uncertain
-external actions before retrying.
 
 Keep secrets, credentials, signed URLs, private transcripts, and unnecessary
 personal or customer data out of tracked state. Use safe evidence references.
